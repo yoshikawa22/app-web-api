@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>SécuriTaux - Taux d'insécurité mondial</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <nav>
+            <h1>🛡 SécuriTaux</h1>
+        </nav>
+        <div class="container">
+            <div class="left">
+                <div class="card">
+                    <h2>Pays</h2>
+                    <input type="text" id="search" placeholder="Rechercher..." style="width:100%;padding:5px;margin-bottom:10px;">
+                    <div id="countries" class="grid"></div>
+                </div>
+                <div class="card">
+                    <h2>Comparaison</h2>
+                    <div class="compare-row">
+                        <select id="select1"></select>
+                        <select id="select2"></select>
+                        <button onclick="compare()">Comparer</button>
+                    </div>
+                     <canvas id="compareChart"></canvas>
+                </div>
+            </div>
+            <div class="right card">
+                <div id="details">Clique sur un pays</div>
+            </div>
+        </div>
+    </body>
+</html>
